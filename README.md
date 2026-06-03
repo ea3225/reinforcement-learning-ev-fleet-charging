@@ -136,6 +136,16 @@ The learned policy successfully balances cost efficiency and charging reliabilit
 
 ---
 
+## Data Availability
+
+The original datasets used in this project are not included in this repository.
+
+The data and environment files were provided as part of Columbia University's *AI for Financial Engineering and Operations Research* course and are therefore not redistributed here.
+
+The repository focuses on the reinforcement learning implementation, training procedure, and experimental analysis. The code can be adapted to equivalent EV charging environments with the same state and action structure.
+
+---
+
 ## Repository Structure
 
 ```text
