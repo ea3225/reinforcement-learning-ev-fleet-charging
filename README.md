@@ -144,6 +144,8 @@ The data and environment files were provided as part of Columbia University's *A
 
 The repository focuses on the reinforcement learning implementation, training procedure, and experimental analysis. The code can be adapted to equivalent EV charging environments with the same state and action structure.
 
+Some utility functions from the original course framework are not redistributed in this repository. Visualizations may require adapting or replacing those helper functions.
+
 ---
 
 ## Repository Structure
